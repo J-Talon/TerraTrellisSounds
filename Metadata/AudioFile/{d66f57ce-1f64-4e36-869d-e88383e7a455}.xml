@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{9f1f0f8e-680e-4b75-bf14-edfaf5673032}">
+	<object class="AudioFile" id="{d66f57ce-1f64-4e36-869d-e88383e7a455}">
 		<property name="assetPath">
-			<value>testsound3.wav</value>
+			<value>Test/testpop1.mp3</value>
 		</property>
 		<property name="frequencyInKHz">
-			<value>44.0999985</value>
+			<value>48</value>
 		</property>
 		<property name="channelCount">
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>6.7802267573696149</value>
+			<value>1.968</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{43c9fab0-573d-420b-bfa2-5639a18d9d3b}</destination>
